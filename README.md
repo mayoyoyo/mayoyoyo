@@ -1,7 +1,7 @@
 # 👋 Hello!
 
 I'm **Hanson**, a software engineer from **Vancouver, BC**.  
-I love making cool stuff and trying new things. Currently building @Frist.
+I love making cool stuff and trying new things. Currently building @Warp.
 
 When I'm not coding, you'll probably find me playing
 - 🏀 basketball
